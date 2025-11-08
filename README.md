@@ -1,0 +1,1 @@
+SignaNova is a real-time computer vision project utilizing scikit-learn for classification and OpenCV with the MediaPipe algorithm for pose estimation. Trained on Kaggle datasets, it accurately detects and interprets sign language gestures in a live video stream.
